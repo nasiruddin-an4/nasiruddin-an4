@@ -22,7 +22,7 @@
 
 I'm a **Full-Stack Software Engineer** based in **Dhaka, Bangladesh** 🇧🇩, currently at **[Betopia Group](https://betopiagroup.com)**. I've shipped **20+ live platforms** — corporate websites, CMS systems, enterprise dashboards, portals and full e-commerce — for Betopia Group's **22+ business units** and for clients in Bangladesh and Saudi Arabia.
 
-I'm not tied to one stack. I build frontends with **React & Next.js**, backends with **Node.js, Express, NestJS and Python**, and data layers on **PostgreSQL, MongoDB and Redis** — then ship them with **Docker, Nginx and Linux VPS**. Right now I'm going deep on **Python, Data Structures & Algorithms** and system design to grow toward software architecture.
+I'm not tied to one stack. I build frontends with **React & Next.js**, backends with **Node.js, Express, NestJS and Python**, and data layers on **PostgreSQL, MongoDB and Redis** — then ship them with **Docker, Nginx, PM2 and GitHub Actions CI/CD** on my own **Linux VPS (Vultr)** or Vercel. Lately I've also been taking projects to **Android / Google Play**. Right now I'm going deep on **Python, Data Structures & Algorithms** and system design to grow toward software architecture.
 
 ```python
 class NasirUddin:
@@ -32,7 +32,7 @@ class NasirUddin:
     frontend   = ["React", "Next.js", "Tailwind CSS", "Zustand"]
     backend    = ["Node.js", "Express", "NestJS", "Python", "REST APIs"]
     databases  = ["PostgreSQL", "MongoDB", "Redis"]
-    devops     = ["Docker", "Nginx", "PM2", "Linux VPS", "Vercel", "AWS S3", "Cloudflare R2"]
+    devops     = ["Docker", "Nginx", "PM2", "GitHub Actions", "Linux VPS (Vultr)", "Vercel", "AWS S3", "Cloudflare R2"]
     learning   = ["Data Structures & Algorithms", "System Design", "Advanced Python"]
     education  = "B.Sc. (Eng.) in CSE — Daffodil Institute of IT (2025)"
     path       = "Software Engineer → Senior → Tech Lead → Software Architect"
@@ -73,7 +73,7 @@ class NasirUddin:
   </tr>
   <tr>
     <td align="center"><b>DevOps & Cloud</b></td>
-    <td><img src="https://skillicons.dev/icons?i=linux,docker,nginx,aws,cloudflare,vercel,netlify&perline=10" /></td>
+    <td><img src="https://skillicons.dev/icons?i=linux,docker,nginx,githubactions,aws,cloudflare,vercel,netlify&perline=10" /></td>
   </tr>
   <tr>
     <td align="center"><b>Tools & Design</b></td>
@@ -102,6 +102,8 @@ class NasirUddin:
 - 🧠 **Data Structures & Algorithms** — consistent practice to sharpen problem-solving fundamentals
 - 🏗️ **NestJS + PostgreSQL** — structured, scalable backend architecture
 - 📐 **System Design** — building toward Tech Lead & Software Architect roles
+- ⚙️ **CI/CD** — GitHub Actions pipelines that auto-deploy to my own VPS on every push to `main`
+- 🚀 **Shipping side projects** — the Biyegolpo wedding-invite template and the Middle Aliyara Android app on Google Play
 
 ---
 
@@ -111,7 +113,7 @@ class NasirUddin:
 - Engineered the **Betopia Group corporate platform** (Next.js, Node.js, MongoDB) — 90/100 mobile performance, zero layout shift
 - Built **Betopia Daily**, internal e-commerce for 3,000+ employees with **Microsoft Azure AD SSO (MSAL)**
 - Architected REST APIs, data models and auth powering **5+ production apps**
-- Own production releases end-to-end: **VPS, Nginx, PM2, Docker, Vercel**, domains & maintenance
+- Own production releases end-to-end: **VPS, Nginx, PM2, Docker, GitHub Actions, Vercel**, domains & maintenance
 
 **🔵 Full-Stack Developer & Junior UX/UI Designer — Daffodil International University** · *Jun 2024 – Jan 2026*
 - Built institutional platforms incl. the **DIU Faculty Directory**, **DIU Media Corner** and **One Student One Laptop**
@@ -166,6 +168,33 @@ class NasirUddin:
       <a href="https://www.nasiruddin.net/projects/diu-faculty-directory">🔗 Case study</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💌 Biyegolpo</h3>
+      <p>Bangla digital wedding invitation, now a reusable template — anyone can drop in their own names, venue and event details and pick the music. Animated, Bangla-first typography.</p>
+      <p><code>Template</code> <code>Bangla UI</code> <code>Animation</code> <code>Vercel</code></p>
+      <a href="https://biyegolpo.vercel.app">🔗 biyegolpo.vercel.app</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📱 Middle Aliyara Youth Welfare</h3>
+      <p>Website and Android app for মধ্য আলীয়ারা যুব কল্যাণ সংগঠন, a local youth welfare organisation — the app is going through Google Play closed testing on its way to production.</p>
+      <p><code>Android</code> <code>Google Play</code> <code>Vercel</code></p>
+      <a href="https://middlealiyara.vercel.app">🔗 middlealiyara.vercel.app</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📈 Growvix</h3>
+      <p>Production site on my own Vultr VPS, managed with PM2 and auto-deployed by a GitHub Actions workflow on every push to <code>main</code>.</p>
+      <p><code>Node.js</code> <code>PM2</code> <code>Vultr VPS</code> <code>GitHub Actions</code></p>
+      <a href="https://growvixbd.com">🔗 growvixbd.com</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧘 Focus Tab</h3>
+      <p>Personal Chrome extension that replaces the new-tab page with my to-dos and forces rest breaks — built for my own daily workflow.</p>
+      <p><code>Chrome Extension</code> <code>JavaScript</code></p>
+    </td>
+  </tr>
 </table>
 
 <details>
@@ -185,7 +214,7 @@ class NasirUddin:
 | [Muhammad Monir Hossain](https://www.nasiruddin.net/projects/muhammad-monir-hossain) | Executive Portfolio | React · Next.js |
 | [Sabina Akter Portfolio](https://www.nasiruddin.net/projects/sabina-akter-portfolio) | Executive Portfolio | React · Next.js |
 
-**🌍 Client & independent work:** [Haraj Al-Madina](https://haraj-new.vercel.app) (Saudi Arabia, Arabic RTL) · [CGFWA](https://cgfwa.vercel.app) · [Mohona](https://mohona-xi.vercel.app) (Cloudflare R2) · [SISTech Engineering](https://sistech-engineering.vercel.app) · [Growvix](https://growvix-theta.vercel.app) · [Middle Aliara Youth Welfare](https://middlealiyara.vercel.app) · [ESS Portal](https://ess-portal-test.vercel.app) · [Portfolio CMS](https://dashboard.nasiruddin.net) · [Habit Tracker](https://nasirhabit-tracker.vercel.app)
+**🌍 Client & independent work:** [Haraj Al-Madina](https://haraj-new.vercel.app) (Saudi Arabia, Arabic RTL) · [CGFWA](https://cgfwa.vercel.app) · [Mohona](https://mohona-xi.vercel.app) (Cloudflare R2) · [SISTech Engineering](https://sistech-engineering.vercel.app) · [ESS Portal](https://ess-portal-test.vercel.app) · [Portfolio CMS](https://dashboard.nasiruddin.net) · [Habit Tracker](https://nasirhabit-tracker.vercel.app)
 
 </details>
 
